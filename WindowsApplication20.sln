@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.23107.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "WindowsApplication20", "WindowsApplication20\WindowsApplication20.vbproj", "{F9EFFFDD-29D1-449B-8BC6-1C8CBC7947EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9EFFFDD-29D1-449B-8BC6-1C8CBC7947EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9EFFFDD-29D1-449B-8BC6-1C8CBC7947EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9EFFFDD-29D1-449B-8BC6-1C8CBC7947EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9EFFFDD-29D1-449B-8BC6-1C8CBC7947EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
